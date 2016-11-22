@@ -1,0 +1,1 @@
+This does not run for long using Docs/inlog as input file: up to t = 48 on a 32-bit system running ubuntu, and to t = 214 on 64-bit.  Frequent "SMALL TIDAL STEP" warnings in the latter run.  No solution sought.
